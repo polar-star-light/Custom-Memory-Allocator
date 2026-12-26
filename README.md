@@ -5,7 +5,7 @@ The allocator manages memory directly through Linux system calls (`mmap()` and `
 
 ## Features
 
--  Custom `malloc()` and `free()` implementations
+- `custom_malloc()` and `custom_free()` implementations
 -  Dynamic memory allocation using `mmap()`
 -  Memory release using `munmap()`
 -  Memory alignment
