@@ -72,7 +72,7 @@ Developed independently as a personal programming project to deepen my understan
 
 
 
-
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/polar-star-light/custom-memory-allocator?utm_source=readme&utm_medium=badge)
 
 
 
