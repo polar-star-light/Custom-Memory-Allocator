@@ -3,6 +3,9 @@
 A custom thread-safe memory allocator implemented from scratch in C. The implementation provides custom `malloc()` and custom `free()`.
 The allocator manages memory directly through Linux system calls (`mmap()` and `munmap()`) and implements block splitting, coalescing, memory alignment and dynamic memory region management.
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/polar-star-light/custom-memory-allocator?utm_source=readme&utm_medium=badge)
+
+
 ## Features
 
 - `custom_malloc()` and `custom_free()` implementations
@@ -71,8 +74,6 @@ The current implementation focuses on educational value over performance.
 Developed independently as a personal programming project to deepen my understanding of dynamic memory management and low-level programming. 
 
 
-
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/polar-star-light/custom-memory-allocator?utm_source=readme&utm_medium=badge)
 
 
 
