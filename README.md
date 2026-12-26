@@ -50,6 +50,7 @@ Remove compiled executables:
 - 1000 deallocations per iteration 
 - Allocation size: 64 bytes
 - Execution time measured using CLOCK_MONOTONIC
+- Compiler optimization: -O2
 
 ### Results
 
