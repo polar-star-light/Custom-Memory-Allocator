@@ -1,6 +1,6 @@
 # Custom Memory Allocator
 
-A custom thread-safe memory allocator implemented from scratch in C. The implementation covers custom `malloc()` and custom `free()`.
+A custom thread-safe memory allocator implemented from scratch in C. The implementation provides custom `malloc()` and custom `free()`.
 The allocator manages memory directly through Linux system calls (`mmap()` and `munmap()`) and implements block splitting, coalescing, memory alignment and dynamic memory region management.
 
 ## Features
@@ -17,7 +17,7 @@ The allocator manages memory directly through Linux system calls (`mmap()` and `
 -  Thread-safety using a global POSIX mutex
 -  Performance benchmarking against standard `malloc()` and `free()`
 
-## Technological tools
+## Technologies
 
 - C17
 - Ubuntu (Linux)
