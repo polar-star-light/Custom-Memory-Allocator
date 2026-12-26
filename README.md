@@ -56,6 +56,12 @@ Remove compiled executables:
 
 Average execution times across 10 benchmark runs:
 
+|  | Runtime |
+|---|---:|
+| Custom allocator | 2.045489 |
+| Standard allocator | 0.019587 |
+| Relative runtime | 104.43 |
+
   Average custom runtime:   2.045489
   Average standard runtime: 0.019587
   Relative runtime:         104.43
