@@ -1,0 +1,15 @@
+
+allocator_test
+benchmark
+
+*.o
+
+build/
+
+.vscode/
+.idea/
+
+*.log
+
+core
+core.*
